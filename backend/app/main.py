@@ -6,6 +6,10 @@ from app.core.config import settings
 
 
 def create_app() -> FastAPI:
+    assert "*" not in settings.cors_origins, (
+        "Wildcard CORS origin is incompatible with allow_credentials=True. "
+        "Set ALLOWED_ORIGINS to explicit origins."
+    )
     app = FastAPI(
         title=settings.app_name,
         version="0.1.0",
