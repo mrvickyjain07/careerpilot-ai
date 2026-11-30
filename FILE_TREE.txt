@@ -1,0 +1,21 @@
+careerpilot-ai-starter/
+├── AGENTS.md
+├── CLAUDE.md
+├── README.md
+├── CONTRIBUTING.md
+├── .env.example
+├── docker-compose.yml
+├── Makefile
+├── .claude/
+│   ├── agents/                 # 12 specialist Claude Code subagents
+│   └── skills/                 # 9 reusable Claude Code skills
+├── .agents/
+│   ├── rules/                  # Antigravity shared workspace rules
+│   └── skills/                 # 4 Antigravity Agent Skills
+├── .github/workflows/ci.yml
+├── backend/                    # FastAPI starter shell and tests
+├── frontend/                   # Next.js PWA starter shell
+├── docs/                       # PRD, architecture, schema, API, security, ops, roadmap
+├── prompts/                    # First-run prompts, phase prompt, handoff, acceptance tests
+├── infra/                      # Reserved for deployment scripts and infrastructure code
+└── tests/                      # Reserved for cross-service integration and browser E2E tests
